@@ -1,4 +1,4 @@
-**## Object## **
+## Object##
 Object have state and behaviour e.x A dog has state and colour.
 Similar to real world object.
 Public  Class dog{
