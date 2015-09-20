@@ -4,7 +4,7 @@ Similar to real world object.
 Public  Class dog{
 }
 In this code dog is an object.
-**## Class**
+**## Class## **
 Template or blueprint that describe behaviour or state that object of its type support.
 ## Diff. b/w object and class
 Object
