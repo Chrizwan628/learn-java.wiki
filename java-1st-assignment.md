@@ -19,7 +19,8 @@ CLASS
 * Class is declared using keyword i.e. class student.
 * Class is a logical quantity.
 * Class does not allocated memory when it is created.
-## Diff b/w primitive or non pre-emptive.## 
+## Diff b/w primitive or non pre-emptive ##
+
 **Pr emptive variable**
 Reserve memory  allocation to store data when you create variable. 
 Byte	8 bit
@@ -53,6 +54,7 @@ char 	16 bit
 is consist of alphabetic character.
 e.x
 char a=’a’;
+
 **non pre-emptive data types.**
 Created by programmer .
 e.x
