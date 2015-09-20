@@ -4,7 +4,7 @@ Similar to real world object.
 Public  Class dog{
 }
 In this code dog is an object.
-**## Class## **
+## Class## 
 Template or blueprint that describe behaviour or state that object of its type support.
 ## Diff. b/w object and class
 Object
@@ -18,7 +18,7 @@ CLASS
 * Class is declared using keyword i.e. class student.
 * Class is a logical quantity.
 * Class does not allocated memory when it is created.
-## Diff b/w primitive or non pre-emptive.
+## Diff b/w primitive or non pre-emptive.## 
 **Pr emptive variable**
 Reserve memory  allocation to store data when you create variable. 
 Byte	8 bit
