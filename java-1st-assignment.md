@@ -6,7 +6,8 @@ Public  Class dog{
 In this code dog is an object.
 ## Class## 
 Template or blueprint that describe behaviour or state that object of its type support.
-## Diff. b/w object and class
+Class is declared using keyword i.e. class student
+## Diff. b/w object and class## 
 Object
 * Object is an instance of class.
 * Object is created through new keyword teacher a = new teacher();
@@ -57,7 +58,6 @@ Created by programmer .
 e.x
 objects;
 it is also called object references, references variable.
-
 
 
 
