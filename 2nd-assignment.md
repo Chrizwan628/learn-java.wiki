@@ -1,4 +1,4 @@
-## Modifier types## 
+## Modifier types
 Java provide the number access of modifier to set access levels for classes , variables method and constructors.
 Four access levels:-
 1 . visible to package the default no modifier are needed.
