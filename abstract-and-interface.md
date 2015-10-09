@@ -37,25 +37,47 @@ As stated above they are used for abstraction. Since methods in interfaces does 
 
 interface MyInterface
 {
-   public void method1();
-   public void method2();
+
+   
+public void method1();
+   
+public void method2();
+
 }
+
 class XYZ implements MyInterface
+
 {
+
   public void method1()
+
   {
+
       System.out.println("implementation of method1");
+
   }
+
   public void method2()
+
   {
+
       System.out.println("implementation of method2");
+
   }
+
   public static void main(String arg[])
+
   {
+
       MyInterface obj = new XYZ();
+
       obj. method1();
+
   }
+
 }
+
 Output:
+
 
 implementation of method1
